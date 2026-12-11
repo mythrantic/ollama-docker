@@ -5,4 +5,4 @@ ollama/
 *.gguf
 *.ggml
 .idea/
-.exe
+*.exe
